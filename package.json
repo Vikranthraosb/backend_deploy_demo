@@ -1,0 +1,21 @@
+{
+  "name": "sample_deploy_backend",
+  "version": "1.0.0",
+  "description": "sample demo project so that i can deploy backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "backend",
+    "chaiaurcode"
+  ],
+  "author": "vikranth",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
